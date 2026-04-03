@@ -1,4 +1,4 @@
-# Gear Tips Outdoor ⚙️
+# ⚙️ Gear Tips Outdoor 
 
 Bem-vindo ao centro de desenvolvimento tecnológico da **Gear Tips**. Aqui, transformamos nossa paixão pelo mundo outdoor em soluções digitais inovadoras para entusiastas de trekking, hiking e atividades ao ar livre.
 
@@ -20,7 +20,7 @@ Nosso principal projeto interno é um sistema de gestão centralizado (**HCMS**)
 
 ### 🔌 Plugins & Integrações
 * **GT Quiz:** Sistema de gamificação inspirado em ferramentas de quiz para engajamento da comunidade.
-* * **GT SSO:** Sistema de Single Sign-On.
+* **GT SSO:** Sistema de Single Sign-On.
 * **Integrações WP:** Ferramentas customizadas para nossos portais em WordPress.
 * **GTC Manager:**
 
