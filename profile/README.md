@@ -1,4 +1,4 @@
-# Gear Tips Outdoor Organization 🏔️
+# Gear Tips Outdoor ⚙️
 
 Bem-vindo ao centro de desenvolvimento tecnológico da **Gear Tips**. Aqui, transformamos nossa paixão pelo mundo outdoor em soluções digitais inovadoras para entusiastas de trekking, hiking e atividades ao ar livre.
 
